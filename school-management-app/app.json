@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "The Arch School",
+    "slug": "the-arch-school",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/LogoM.png",
+    "scheme": "thearchschool",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#e34622",
+        "foregroundImage": "./assets/images/LogoM.png",
+        "backgroundImage": "./assets/images/LogoM.png",
+        "monochromeImage": "./assets/images/LogoM.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.thearchschool"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/LogoM.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/LogoM.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#e34622",
+          "dark": {
+            "backgroundColor": "#e34622"
+          }
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "8a250d4d-501e-4fd2-8af4-c0e73304dc9d"
+      }
+    }
+  }
+}
